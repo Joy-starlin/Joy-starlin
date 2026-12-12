@@ -1,0 +1,578 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Jaylo</title>
+  <link rel="icon" type="image/png" href="logo.png" />
+
+  <!-- Google Fonts (Montserrat, Raleway, Open Sans) -->
+  <link rel="preconnect" href="https://googleapis.com" />
+  <link rel="preconnect" href="https://gstatic.com" crossorigin />
+  <link href="https://googleapis.com" rel="stylesheet" />
+
+  <!-- Font Awesome (for divider arrows & pillar background icons) -->
+  <link rel="stylesheet" href="https://cloudflare.com" />
+
+  <!-- Devicon (for Skills logos) -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/devicon.min.css" />
+
+  <!-- Your Stylesheet -->
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+  <!-- HERO SECTION -->
+  <header class="hero" id="top">
+  <!-- Full-bleed photo cover (diagonal right on desktop, full-screen on mobile) -->
+  <div class="hero-photo-cover" aria-hidden="true">
+    <img src="me.png" alt="Nakimuli Karen Joy" />
+  </div>
+
+  <nav class="navbar">
+    <a href="#top" class="logo-mark" aria-label="Home">
+      <img src="logo.png" alt="Jaylo" />
+    </a>
+
+    <button class="menu-toggle" aria-label="Toggle navigation" aria-expanded="false">
+      <span></span>
+      <span></span>
+      <span></span>
+    </button>
+
+    <ul class="nav-links">
+      <li><a href="#about">ABOUT ME</a></li>
+      <li><a href="#skills">SKILLS</a></li>
+      <li><a href="#projects">PROJECTS</a></li>
+      <li><a href="#contact" class="btn-nav-contact">CONTACT ME</a></li>
+    </ul>
+  </nav>
+
+  <div class="hero-container">
+    <div class="hero-text">
+      <p class="greeting">Hi, I am</p>
+      <h1 class="name">Nakimuli <br> Karen Joy</h1>
+      <p class="role">AI &amp; ML Engineer</p>
+
+      <!-- Primary CTA + Animated CV Download Button -->
+      <div class="hero-actions">
+        <a href="#contact" class="btn-primary">GET IN TOUCH</a>
+        <a href="Nakimuli-Karen-Joy-CV.pdf" download class="btn-cv">
+          <span>DOWNLOAD CV</span>
+          <svg class="bounce-icon" xmlns="http://w3.org" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/>
+            <polyline points="7 10 12 15 17 10"/>
+            <line x1="12" y1="15" x2="12" y2="3"/>
+          </svg>
+        </a>
+      </div>
+    </div>
+
+    <!-- Social Links (Below buttons on desktop, stacked bottom-right on mobile) -->
+    <div class="social-links">
+      <!-- LinkedIn -->
+      <a href="https://www.linkedin.com/in/karen-joy-b8807b328" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">
+        <svg xmlns="http://w3.org" width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+          <path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z"/>
+        </svg>
+      </a>
+
+      <!-- GitHub -->
+      <a href="https://github.com/Joy-Starlin" target="_blank" rel="noopener noreferrer" aria-label="GitHub">
+        <svg xmlns="http://w3.org" width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+          <path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/>
+        </svg>
+      </a>
+
+      <!-- X (Twitter) -->
+      <a href="https://x.com/Joy_Starlin" target="_blank" rel="noopener noreferrer" aria-label="X">
+        <svg xmlns="http://w3.org" width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+          <path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/>
+        </svg>
+      </a>
+    </div>
+  </div>
+</header>
+
+
+  <!-- DARK INTRO BANNER (Matches IT BERRIES layout) -->
+  <section class="intro-banner">
+    <div class="banner-inner">
+      <h2>AI &amp; PRODUCTION SYSTEMS</h2>
+      <p>
+        I build reliable, end-to-end machine learning and LLM-powered applications—from data ingestion and predictive modeling to containerized APIs and automated monitoring in production. Focused on practical AI systems that solve real problems cleanly and at scale.
+      </p>
+      <a href="#projects" class="bracket-btn light">EXPLORE WORK</a>
+    </div>
+    <div class="watermark" aria-hidden="true">AI</div>
+  </section>
+
+  <!-- ABOUT ME + SKILLS SECTION -->
+  <section class="light-radial-section" id="about">
+    <div class="section-container">
+      <div class="boxed-heading">
+        <h2>ABOUT ME</h2>
+      </div>
+
+      <p class="section-intro">
+        I am an AI &amp; ML Engineer with a strong foundation in backend software engineering. I bridge the gap between experimental notebooks and resilient production services—combining clean API design, reproducible ML pipelines, and retrieval-augmented generation.
+      </p>
+
+      <div class="center-action">
+        <a href="#skills" class="bracket-btn dark">VIEW SKILLS</a>
+      </div>
+
+      <!-- Template decorative divider -->
+      <div class="separator" aria-hidden="true">
+        <span></span><i class="fa-solid fa-angles-down"></i><span></span>
+      </div>
+
+      <!-- 3 Pillars matching Design / Development / Maintenance -->
+      <div class="pillars-grid">
+        <div class="pillar-item">
+          <i class="fa-solid fa-layer-group pillar-bg-icon" aria-hidden="true"></i>
+          <h3>SOFTWARE ENGINEERING</h3>
+          <p>
+            Architecting fast, maintainable Python backends, REST APIs, relational databases, and browser automation pipelines built for reliability.
+          </p>
+        </div>
+
+        <div class="pillar-item">
+          <i class="fa-solid fa-brain pillar-bg-icon" aria-hidden="true"></i>
+          <h3>MACHINE LEARNING</h3>
+          <p>
+            Training, validating, and explaining tabular, deep learning, and time-series forecasting models with rigorous feature engineering.
+          </p>
+        </div>
+
+        <div class="pillar-item pillar-center">
+          <i class="fa-solid fa-gears pillar-bg-icon" aria-hidden="true"></i>
+          <h3>LLMS &amp; MLOPS</h3>
+          <p>
+            Deploying RAG pipelines, vector search, Dockerized inference services, CI/CD workflows, and continuous model monitoring.
+          </p>
+        </div>
+      </div>
+
+      <div class="separator" id="skills" aria-hidden="true">
+        <span></span><i class="fa-solid fa-angles-down"></i><span></span>
+      </div>
+
+      <!-- SKILLS -->
+      <div class="boxed-heading">
+        <h2>SKILLS</h2>
+      </div>
+
+      <!-- Category 1: Software Engineering -->
+<div class="skill-category">
+  <h3 class="skill-cat-title">SOFTWARE ENGINEERING:</h3>
+  <div class="skills-grid">
+    <div class="skill-card">
+      <div class="skill-icon-box"><i class="devicon-python-plain colored"></i></div>
+      <span>PYTHON</span>
+    </div>
+    <div class="skill-card">
+      <div class="skill-icon-box"><i class="devicon-fastapi-plain colored"></i></div>
+      <span>FASTAPI</span>
+    </div>
+    <div class="skill-card">
+      <div class="skill-icon-box">
+        <!-- REST APIs SVG -->
+        <svg viewBox="0 0 24 24" fill="none" stroke="#1b4f72" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M8 3H5a2 2 0 0 0-2 2v3m18 0V5a2 2 0 0 0-2-2h-3m0 18h3a2 2 0 0 0 2-2v-3M3 16v3a2 2 0 0 0 2 2h3"/>
+          <path d="M7 10h10l-3-3m3 7H7l3 3"/>
+        </svg>
+      </div>
+      <span>REST APIS</span>
+    </div>
+    <div class="skill-card">
+      <div class="skill-icon-box"><i class="devicon-postgresql-plain colored"></i></div>
+      <span>POSTGRESQL</span>
+    </div>
+    <div class="skill-card">
+      <div class="skill-icon-box">
+        <!-- PWA Official-Style SVG -->
+        <svg viewBox="0 0 64 26" fill="none" aria-hidden="true">
+          <path d="M47.3 18.8l2-5.1h5.6l-2.8-7.4 3-7.6L64 22h-6.6l-1.3-3.2h-8.8z" fill="#5A0FC8"/>
+          <path d="M35.5 22L44.2 0h6.4l-5.5 13.7L48.3 22h-6.2l-1.5-4.1L38.9 22h-3.4z" fill="#3D3D3D"/>
+          <path d="M21.4 0h6.4l3.5 12.6L35.4 0h5.7l-7.2 22h-5.8l-3.4-12-3.4 12h-5.8L8.3 0H14l4.1 12.6L21.4 0z" fill="#3D3D3D"/>
+          <path d="M0 0h9.4c4.7 0 7.7 2.8 7.7 7.3 0 4.6-3.1 7.5-7.9 7.5H6V22H0V0zm6 9.8h2.8c1.7 0 2.7-.9 2.7-2.5 0-1.5-1-2.4-2.7-2.4H6v4.9z" fill="#3D3D3D"/>
+        </svg>
+      </div>
+      <span>PWA</span>
+    </div>
+    <div class="skill-card">
+      <div class="skill-icon-box"><i class="devicon-playwright-plain colored"></i></div>
+      <span>PLAYWRIGHT</span>
+    </div>
+    <div class="skill-card">
+      <div class="skill-icon-box"><i class="devicon-puppeteer-plain colored"></i></div>
+      <span>PUPPETEER</span>
+    </div>
+    <div class="skill-card">
+      <div class="skill-icon-box"><i class="devicon-git-plain colored"></i></div>
+      <span>GIT &amp; GITHUB</span>
+    </div>
+  </div>
+</div>
+
+<!-- Category 2: Machine Learning (Learning Now) -->
+<div class="skill-category">
+  <h3 class="skill-cat-title">MACHINE LEARNING (LEARNING NOW):</h3>
+  <div class="skills-grid">
+    <div class="skill-card">
+      <div class="skill-icon-box"><i class="devicon-numpy-plain colored"></i></div>
+      <span>NUMPY</span>
+    </div>
+    <div class="skill-card">
+      <div class="skill-icon-box"><i class="devicon-pandas-plain colored"></i></div>
+      <span>PANDAS</span>
+    </div>
+    <div class="skill-card">
+      <div class="skill-icon-box"><i class="devicon-scikitlearn-plain colored"></i></div>
+      <span>SCIKIT-LEARN</span>
+    </div>
+    <div class="skill-card">
+      <div class="skill-icon-box">
+        <!-- Time-Series Forecasting SVG -->
+        <svg viewBox="0 0 24 24" fill="none" stroke="#0d6efd" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M3 3v18h18"/>
+          <path d="M7 15l4-4 3 3 4-5"/>
+          <path d="M18 9l3-3" stroke-dasharray="2 2"/>
+        </svg>
+      </div>
+      <span>TIME-SERIES FORECASTING</span>
+    </div>
+    <div class="skill-card">
+      <div class="skill-icon-box"><i class="devicon-pytorch-original colored"></i></div>
+      <span>PYTORCH</span>
+    </div>
+    <div class="skill-card">
+      <div class="skill-icon-box">
+        <!-- HuggingFace Clean SVG -->
+        <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+          <circle cx="12" cy="12" r="10" fill="#FFD21E"/>
+          <circle cx="8.5" cy="9.5" r="1.3" fill="#1A1A1A"/>
+          <circle cx="15.5" cy="9.5" r="1.3" fill="#1A1A1A"/>
+          <path d="M8.5 13.5c1 1.8 6 1.8 7 0" stroke="#1A1A1A" stroke-width="1.6" stroke-linecap="round"/>
+          <path d="M5.5 15.5c-.8-1.2-.5-2.8.5-3.2.8-.3 1.5.4 1.8 1.2M18.5 15.5c.8-1.2.5-2.8-.5-3.2-.8-.3-1.5.4-1.8 1.2" stroke="#1A1A1A" stroke-width="1.5" stroke-linecap="round"/>
+        </svg>
+      </div>
+      <span>HUGGINGFACE</span>
+    </div>
+    <div class="skill-card">
+      <div class="skill-icon-box">
+        <!-- SHAP Explainability SVG -->
+        <svg viewBox="0 0 24 24" fill="none" stroke="#d63384" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <line x1="12" y1="3" x2="12" y2="21"/>
+          <rect x="12" y="5" width="7" height="3" rx="1" fill="#d63384"/>
+          <rect x="5" y="10.5" width="7" height="3" rx="1" fill="#0d6efd" stroke="#0d6efd"/>
+          <rect x="12" y="16" width="5" height="3" rx="1" fill="#d63384"/>
+        </svg>
+      </div>
+      <span>SHAP</span>
+    </div>
+  </div>
+</div>
+
+<!-- Category 3: LLMs and MLOps -->
+<div class="skill-category">
+  <h3 class="skill-cat-title">LLMS AND MLOPS:</h3>
+  <div class="skills-grid">
+    <div class="skill-card">
+      <div class="skill-icon-box">
+        <!-- RAG (Document + Spark/Search) SVG -->
+        <svg viewBox="0 0 24 24" fill="none" stroke="#198754" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h7"/>
+          <polyline points="14 2 14 8 20 8"/>
+          <circle cx="16.5" cy="16.5" r="3.5"/>
+          <line x1="19" y1="19" x2="21.5" y2="21.5"/>
+        </svg>
+      </div>
+      <span>RAG</span>
+    </div>
+    <div class="skill-card">
+      <div class="skill-icon-box">
+        <!-- Embeddings (Vector Nodes) SVG -->
+        <svg viewBox="0 0 24 24" fill="none" stroke="#6f42c1" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <circle cx="6" cy="6" r="2.5" fill="#6f42c1"/>
+          <circle cx="18" cy="7" r="2.5" fill="#6f42c1"/>
+          <circle cx="7" cy="18" r="2.5" fill="#6f42c1"/>
+          <circle cx="17" cy="17" r="2.5" fill="#6f42c1"/>
+          <line x1="8.2" y1="6.3" x2="15.5" y2="6.8"/>
+          <line x1="6.2" y1="8.5" x2="6.8" y2="15.5"/>
+          <line x1="8" y1="8" x2="15.2" y2="15.2"/>
+          <line x1="9.5" y1="17.8" x2="14.5" y2="17.2"/>
+        </svg>
+      </div>
+      <span>EMBEDDINGS</span>
+    </div>
+    <div class="skill-card">
+      <div class="skill-icon-box">
+        <!-- pgvector (Database + Vector Arrow) SVG -->
+        <svg viewBox="0 0 24 24" fill="none" stroke="#336791" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <ellipse cx="11" cy="5" rx="7" ry="3"/>
+          <path d="M4 5v14c0 1.66 3.13 3 7 3 1.1 0 2.14-.11 3.07-.3"/>
+          <path d="M4 12c0 1.66 3.13 3 7 3"/>
+          <path d="M15 19l5-5m0 0h-4m4 0v4" stroke="#0d6efd"/>
+        </svg>
+      </div>
+      <span>PGVECTOR</span>
+    </div>
+    <div class="skill-card">
+      <div class="skill-icon-box"><i class="devicon-docker-plain colored"></i></div>
+      <span>DOCKER</span>
+    </div>
+    <div class="skill-card">
+      <div class="skill-icon-box">
+        <!-- MLflow Official-Style M Wave SVG -->
+        <svg viewBox="0 0 24 24" fill="none" stroke="#0194e2" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M3 16V9a3 3 0 0 1 6 0v7"/>
+          <path d="M9 11a3 3 0 0 1 6 0v5"/>
+          <polyline points="18 7 21 10 18 13"/>
+          <line x1="15" y1="10" x2="21" y2="10"/>
+        </svg>
+      </div>
+      <span>MLFLOW</span>
+    </div>
+    <div class="skill-card">
+      <div class="skill-icon-box"><i class="devicon-githubactions-plain colored"></i></div>
+      <span>GITHUB ACTIONS CI/CD</span>
+    </div>
+    <div class="skill-card">
+      <div class="skill-icon-box">
+        <!-- Model Monitoring (Pulse / Telemetry) SVG -->
+        <svg viewBox="0 0 24 24" fill="none" stroke="#dc3545" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <rect x="2" y="3" width="20" height="14" rx="2"/>
+          <polyline points="6 10 9 10 11 6 13 14 15 10 18 10"/>
+          <line x1="8" y1="21" x2="16" y2="21"/>
+          <line x1="12" y1="17" x2="12" y2="21"/>
+        </svg>
+      </div>
+      <span>MODEL MONITORING</span>
+    </div>
+  </div>
+</div>
+  </section>
+
+  <!-- PROJECTS SECTION (Replaces Portfolio) -->
+  <section class="projects-section" id="projects">
+    <div class="projects-banner">
+      <div class="boxed-heading">
+        <h2>PROJECTS</h2>
+      </div>
+    </div>
+
+    <div class="filter-bar">
+      <button class="filter-btn active" data-filter="all">ALL</button>
+      <button class="filter-btn" data-filter="ml">AI / ML</button>
+      <button class="filter-btn" data-filter="backend">BACKEND &amp; MLOPS</button>
+    </div>
+
+    <div class="projects-grid">
+      <article class="project-tile" data-category="ml" style="background: radial-gradient(circle at center, #2d1447, #0b0712);">
+        <div class="project-overlay">
+          <span class="project-tag">RAG &amp; LLM System</span>
+          <h3>Enterprise Knowledge Assistant</h3>
+          <p>Hybrid semantic search with pgvector, FastAPI, and citation grounding.</p>
+          <div class="project-links">
+            <a href="#" class="bracket-btn light small">DEMO</a>
+            <a href="#" class="bracket-btn light small">CODE</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="project-tile" data-category="ml" style="background: linear-gradient(135deg, #101820, #1f2f3d);">
+        <div class="project-overlay">
+          <span class="project-tag">Time-Series &amp; SHAP</span>
+          <h3>Demand Forecasting Engine</h3>
+          <p>Multi-horizon forecasting pipeline with PyTorch and SHAP explainability.</p>
+          <div class="project-links">
+            <a href="#" class="bracket-btn light small">DEMO</a>
+            <a href="#" class="bracket-btn light small">CODE</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="project-tile" data-category="backend" style="background: linear-gradient(135deg, #141e18, #0b110d);">
+        <div class="project-overlay">
+          <span class="project-tag">Automation &amp; API</span>
+          <h3>Automated Data Scraper &amp; API</h3>
+          <p>Playwright ingestion workers feeding PostgreSQL and REST endpoints.</p>
+          <div class="project-links">
+            <a href="#" class="bracket-btn light small">DEMO</a>
+            <a href="#" class="bracket-btn light small">CODE</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="project-tile" data-category="backend" style="background: radial-gradient(circle at center, #13274f, #090d16);">
+        <div class="project-overlay">
+          <span class="project-tag">MLOps Pipeline</span>
+          <h3>Automated Model Drift Monitor</h3>
+          <p>Dockerized inference service tracked with MLflow and GitHub Actions CI/CD.</p>
+          <div class="project-links">
+            <a href="#" class="bracket-btn light small">DEMO</a>
+            <a href="#" class="bracket-btn light small">CODE</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="project-tile" data-category="ml" style="background: linear-gradient(135deg, #2b1829, #120a11);">
+        <div class="project-overlay">
+          <span class="project-tag">NLP &amp; HuggingFace</span>
+          <h3>Domain Document Classifier</h3>
+          <p>Fine-tuned transformer model served via async FastAPI microservices.</p>
+          <div class="project-links">
+            <a href="#" class="bracket-btn light small">DEMO</a>
+            <a href="#" class="bracket-btn light small">CODE</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="project-tile" data-category="backend" style="background: linear-gradient(135deg, #1d1d1d, #0d0d0d);">
+        <div class="project-overlay">
+          <span class="project-tag">Full-Stack PWA</span>
+          <h3>Offline-First Analytics PWA</h3>
+          <p>Progressive Web App backed by PostgreSQL and real-time REST sync.</p>
+          <div class="project-links">
+            <a href="#" class="bracket-btn light small">DEMO</a>
+            <a href="#" class="bracket-btn light small">CODE</a>
+          </div>
+        </div>
+      </article>
+    </div>
+
+    <div class="projects-footer-note">
+      And many more to come!
+    </div>
+  </section>
+
+  <!-- CONTACT SECTION -->
+  <section class="light-radial-section" id="contact">
+    <div class="section-container">
+      <div class="boxed-heading">
+        <h2>CONTACT</h2>
+      </div>
+
+      <p class="section-intro">
+        Looking for an AI &amp; ML Engineer to build intelligent applications, production APIs, or data pipelines? Send a message below and I will get back to you promptly.
+      </p>
+
+  <div class="contact-card">
+  <p class="contact-card-label">DIRECT CHANNELS</p>
+
+  <div class="contact-links-stack">
+    <!-- Primary Email Button -->
+    <a href="mailto:jaylojoy123@gmail.com" class="contact-stack-btn primary">
+      <svg xmlns="http://w3.org" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <rect x="2" y="4" width="20" height="16" rx="2"/>
+        <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/>
+      </svg>
+      <span>Email</span>
+    </a>
+
+    <!-- GitHub Button -->
+    <a href="https://github.com/Joy-starlin" target="_blank" rel="noopener noreferrer" class="contact-stack-btn">
+      <svg xmlns="http://w3.org" width="19" height="19" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+        <path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/>
+      </svg>
+      <span>GitHub</span>
+    </a>
+
+    <!-- LinkedIn Button -->
+    <a href="https://www.linkedin.com/in/karen-joy-b8807b328" target="_blank" rel="noopener noreferrer" class="contact-stack-btn">
+      <svg xmlns="http://w3.org" width="19" height="19" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+        <path d="M4.98 3.5c0 1.381-1.11 2.5-2.48 2.5s-2.48-1.119-2.48-2.5c0-1.38 1.11-2.5 2.48-2.5s2.48 1.12 2.48 2.5zm.02 4.5h-5v16h5v-16zm7.982 0h-4.968v16h4.969v-8.399c0-4.67 6.029-5.052 6.029 0v8.399h4.988v-10.131c0-7.88-8.922-7.593-11.018-3.714v-2.155z"/>
+      </svg>
+      <span>LinkedIn</span>
+    </a>
+  </div>
+</div>
+
+</div>
+
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <a href="#top" class="back-to-top">
+      <i class="fa-solid fa-angles-up"></i>
+      <span>BACK TO TOP</span>
+    </a>
+
+    <div class="footer-socials">
+  <!-- GitHub -->
+  <a href="https://github.com/Joy-starlin" target="_blank" rel="noopener noreferrer" aria-label="GitHub">
+    <svg xmlns="http://w3.org" width="22" height="22" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+      <path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/>
+    </svg>
+  </a>
+
+  <!-- LinkedIn -->
+  <a href="https://www.linkedin.com/in/karen-joy-b8807b328" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">
+    <svg xmlns="http://w3.org" width="22" height="22" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+      <path d="M4.98 3.5c0 1.381-1.11 2.5-2.48 2.5s-2.48-1.119-2.48-2.5c0-1.38 1.11-2.5 2.48-2.5s2.48 1.12 2.48 2.5zm.02 4.5h-5v16h5v-16zm7.982 0h-4.968v16h4.969v-8.399c0-4.67 6.029-5.052 6.029 0v8.399h4.988v-10.131c0-7.88-8.922-7.593-11.018-3.714v-2.155z"/>
+    </svg>
+  </a>
+
+  <!-- X (Twitter) -->
+  <a href="https://x.com/Joy_Starlin" target="_blank" rel="noopener noreferrer" aria-label="X">
+    <svg xmlns="http://w3.org" width="21" height="21" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+      <path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/>
+    </svg>
+  </a>
+
+  <!-- Email -->
+  <a href="mailto:jaylojoy123@gmail.com" aria-label="Email">
+    <svg xmlns="http://w3.org" width="23" height="23" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+      <rect x="2" y="4" width="20" height="16" rx="2"/>
+      <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/>
+    </svg>
+  </a>
+</div>
+
+
+    <p class="copyright">&copy;2026 Nakimuli Karen Joy. All Rights Reserved.</p>
+  </footer>
+
+  <script>
+    // Simple filter tabs for Projects
+    const filterButtons = document.querySelectorAll('.filter-btn');
+    const projectTiles = document.querySelectorAll('.project-tile');
+
+    filterButtons.forEach((btn) => {
+      btn.addEventListener('click', () => {
+        filterButtons.forEach((b) => b.classList.remove('active'));
+        btn.classList.add('active');
+        const filter = btn.dataset.filter;
+
+        projectTiles.forEach((tile) => {
+          if (filter === 'all' || tile.dataset.category === filter) {
+            tile.style.display = 'flex';
+          } else {
+            tile.style.display = 'none';
+          }
+        });
+      });
+    });
+
+    const menuToggle = document.querySelector('.menu-toggle');
+  const navLinks = document.querySelector('.nav-links');
+
+  menuToggle.addEventListener('click', () => {
+    const isOpen = navLinks.classList.toggle('active');
+    menuToggle.classList.toggle('open', isOpen);
+    menuToggle.setAttribute('aria-expanded', isOpen);
+  });
+
+  document.querySelectorAll('.nav-links a').forEach(link => {
+    link.addEventListener('click', () => {
+      navLinks.classList.remove('active');
+      menuToggle.classList.remove('open');
+      menuToggle.setAttribute('aria-expanded', 'false');
+    });
+  });
+  </script>
+</body>
+</html>
