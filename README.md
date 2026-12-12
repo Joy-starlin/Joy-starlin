@@ -1,61 +1,29 @@
-# Hi, I'm Nakimuli Karen Joy 👋
+# Joy Karen
 
-### AI & ML Engineer | Production Systems & Backend Architecture
-
-I build reliable, end-to-end machine learning and LLM-powered applications—from data ingestion and predictive modeling to containerized APIs and automated monitoring in production. Focused on practical AI systems that solve real problems cleanly and at scale.
-
-[![Portfolio](https://shields.io)](https://jayloz.com)
-[![Email](https://shields.io)](mailto:jaylojoy123@gmail.com)
-[![LinkedIn](https://shields.io)](https://www.linkedin.com/in/karen-joy-b8807b328)
-[![X](https://shields.io)](https://x.com/Joy_Starlin)
+ Software Engineering student @ Bugema University, Uganda (Year 2)
+ Specializing in **AI & Machine Learning**
+ Building tech that matters in East Africa and beyond
 
 ---
 
-### What I Do
+## What I'm working on
+- Learning Python and ML fundamentals
+- Exploring how AI can solve real problems
 
-* **Software Engineering:** Architecting fast, maintainable Python backends, REST APIs, relational databases, and browser automation pipelines built for reliability.
-* **Machine Learning:** Training, validating, and explaining tabular, deep learning, and time-series forecasting models with rigorous feature engineering.
-* **LLMs & MLOps:** Deploying RAG pipelines, vector search, Dockerized inference services, CI/CD workflows, and continuous model monitoring.
+ ## Currently learning
+`Python` · `Machine Learning` · `Data Science basics`
 
----
+## 💻 Skills so far
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat&logo=css3&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
 
-### Featured Work
+##  Connect with me
+-  LinkedIn: [https://www.linkedin.com/in/karen-joy-b8807b328](#)
+-  Email:[jaylojoy123@gmail.com](#)
 
-* **Enterprise Knowledge Assistant** — End-to-end Retrieval-Augmented Generation (RAG) system using vector embeddings and `pgvector` for grounded document Q&A.
-* **Demand Forecasting Engine** — Time-series forecasting pipeline built with Python, Pandas, and scikit-learn for predictive inventory and demand planning.
-* **Automated Model Drift Monitor** — Continuous MLOps telemetry service tracking data drift, feature distributions, and prediction degradation in production.
-* **Domain Document Classifier** — Transformer-based document classification workflow with SHAP explainability and reproducible experiment tracking via MLflow.
-* **Automated Data Scraper & REST API** — Asynchronous browser automation and data extraction pipeline powered by Playwright, FastAPI, and PostgreSQL.
-* **Offline-First Analytics PWA** — Progressive Web App delivering resilient client-side analytics with background synchronization.
+## Fun fact
+I'm on a mission to bring AI innovation to Uganda 🇺🇬
 
----
-
-### Tech Stack
-
-#### Software Engineering
-![Python](https://shields.io)
-![FastAPI](https://shields.io)
-![REST APIs](https://shields.io)
-![PostgreSQL](https://shields.io)
-![PWA](https://shields.io)
-![Playwright](https://shields.io)
-![Puppeteer](https://shields.io)
-![Git & GitHub](https://shields.io)
-
-#### Machine Learning
-![NumPy](https://shields.io)
-![Pandas](https://shields.io)
-![scikit-learn](https://shields.io)
-![Time-Series Forecasting](https://shields.io)
-![PyTorch](https://shields.io)
-![HuggingFace](https://shields.io)
-![SHAP](https://shields.io)
-
-#### LLMs & MLOps
-![RAG](https://shields.io)
-![Embeddings](https://shields.io)
-![pgvector](https://shields.io)
-![Docker](https://shields.io)
-![MLflow](https://shields.io)
-![GitHub Actions CI/CD](https://shields.io)
-![Model Monitoring](https://shields.io)
+*"Every expert was once a beginner."*
